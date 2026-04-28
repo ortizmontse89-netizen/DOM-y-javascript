@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM y javascript</title>
+    <style>
+        #caja { border: 3px solid blue; padding: 20px; width: 300px;}
+    </style>
+</head>
+<script type="text/javascript">
+    function cambiarTitulo(){
+        var titulo =
+        document.getElementById("Titulo");
+        if(titulo.innerHTML == "Titulo inicial"){
+            titulo.innerHTML = "Titulo inicial";
+        titulo.innerHTML = "Nuevo titulo";
+    }
+    else{
+        titulo.innerHTML = "Titulo inicial";
+    }
+        document.getElementById("caja").innerHTML = "Nuevo contenido";
+    }
+        function cambiaAnchoImagen (){
+            var imagen = document.getElementById("imagen");
+            imagen.width= imagen.width + 100;
+        }
+        function cambiaSrc (){
+            document.getElementById("imagen").src = "quijote.jpg";
+        }
+        function cambiaCaja(){
+            var caja = document.getElementById("caja");
+            caja.style.width = "500px";
+            caja.style.backgroundColor = "lightgreen";
+            caja.style.fontSize = "50px";
+            caja.style.color = "red";
+        }
+</script>
+<body>
+    <h1 id="Titulo">Titulo inicial</h1>
+    <div id="caja">Contenido caja</div>
+    <img id="imagen" src="molino.jpg" width="200" height="300">
+    <br>
+    <button onclick="cambiarTitulo()">Cambiar titulo</button>
+    <button onclick="cambiaAnchoImagen()">Cambiar ancho imagen</button>
+    <button onclick="cambiaSrc()">Cambiar imagen</button>
+    <button onclick="cambiaCaja()">Cambiar caja</button>
+</body>
+</html>
